@@ -1,0 +1,18 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+ position: relative;
+  min-height: 100vh;
+  background: url("/hero-bg.jpg") center/cover no-repeat;
+  color: white;
+  font-family: "Manrope", sans-serif;
+}
+
+/* Remove weird backgrounds */
+p, span, a, h1, h2, h3 {
+  background: none !important;
+}

@@ -1,0 +1,220 @@
+/* PAGE */
+.page {
+  background: #f8fafc;
+}
+
+/* HERO */
+.hero {
+  padding: 80px 20px;
+
+  background: linear-gradient(
+    135deg,
+    #050705 0%,
+    #013220 50%,
+    #0b1a12 100%
+  );
+
+  color: white;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* SEARCH */
+.searchBox {
+  margin-top: 20px;
+  display: flex;
+  height: 45px;
+
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.searchBox input {
+  flex: 1;
+  border: none;
+  padding: 0 10px;
+}
+
+.searchBox button {
+  background: #013220;
+  color: white;
+  border: none;
+  padding: 0 20px;
+}
+
+/* LOCATION */
+.locationBtn {
+  margin-top: 10px;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.4);
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* METHODS */
+.methods {
+  padding: 60px 20px;
+  color: #0b1a12;
+  margin-top: 10px !important;
+
+  h2{
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+}
+
+.methodGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.methodCard {
+  background: white;
+  color: #0b1a12;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border-radius: 12px;
+  gap: 12px;
+  cursor: pointer;
+  border: 1px solid #ddd;
+  transition: 0.3s;
+}
+
+.methodCard:hover {
+  transform: translateY(-5px);
+}
+
+.active {
+  border: 2px solid #013220;
+}
+
+/* BUTTON */
+.subscribeBtn {
+  margin-top: 20px;
+  background: #013220;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+}
+
+/* MESSAGE */
+.message {
+  margin-top: 10px;
+  color: green;
+}
+
+/* PREVIEW */
+.preview {
+  padding: 60px 20px;
+  color: #0b1a12;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 40px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+/* IMAGE WRAPPER */
+.imageWrapper {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* IMAGE */
+.imageWrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* 🔥 VERY IMPORTANT */
+  display: block;
+}
+
+/* OVERLAY */
+.imageWrapper::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.5), transparent);
+}
+
+/* STATUS */
+.status {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 6px;
+  color: white;
+  z-index: 2;
+}
+
+.urgent {
+  background: #e63946;
+}
+
+.ongoing {
+  background: #f4a261;
+}
+
+.resolved {
+  background: #2a9d8f;
+}
+
+/* CONTENT */
+.cardContent {
+  padding: 16px;
+}
+
+.cardContent h4 {
+  margin-bottom: 6px;
+  font-size: 16px;
+  color: #0b1a12;
+}
+
+.cardContent p {
+  color: #666;
+  font-size: 14px;
+}
+
+.date {
+  font-size: 12px;
+  color: #999;
+  margin-top: 6px;
+  display: block;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .methodGrid,
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,129 @@
+.page {
+  min-height: 100vh;
+}
+
+/* HERO */
+.hero {
+  background: url("/hero-bg.jpg") center/cover no-repeat;
+  padding-bottom: 60px;
+}
+
+.heroContent {
+  text-align: center;
+  color: white;
+  margin-top: 60px;
+}
+
+.searchBox {
+  margin-top: 20px;
+}
+
+.searchBox input {
+  width: 100%;
+  max-width: 500px;
+  padding: 14px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+/* MAIN */
+.main {
+  background: #f9fafb;
+  padding: 50px 20px;
+}
+
+.container {
+  display: flex;
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 260px;
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.sidebar button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.sidebar button:hover {
+  background: #f0fdf4;
+}
+
+.active {
+  background: #013220 !important;
+  color: white;
+}
+
+/* CONTENT */
+.content {
+  flex: 1;
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+}
+
+/* ANIMATION */
+.fade {
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* FAQ */
+.faqItem {
+  border-bottom: 1px solid #eee;
+  padding: 10px 0;
+}
+
+.faqQuestion {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.faqAnswer {
+  margin-top: 6px;
+  color: #555;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    display: flex;
+    overflow-x: auto;
+  }
+
+  .sidebar button {
+    flex: 1;
+    white-space: nowrap;
+  }
+}

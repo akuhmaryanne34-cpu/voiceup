@@ -1,0 +1,194 @@
+/* Navbar */
+.navbar {
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(
+  135deg,
+  #050705 0%,
+  #013220 50%,
+  #0b1a12 100%
+);
+  padding: 16px 20px;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+  color: #2ebe89;
+  background: none;
+  text-decoration: none;
+
+  span{
+    color: white;
+    font-family: "Orbitron",sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+  }
+}
+
+/* Desktop Links */
+.navLinks {
+  display: flex;
+  gap: 28px;
+}
+
+/* Links */
+.link {
+  color: white;
+  text-decoration: none;
+  background: none;
+  font-size: 15px;
+  font-family: "Poppins",sans-serif;
+  position: relative;
+}
+
+/* Hover underline */
+.link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0%;
+  height: 2px;
+  background: #34d399;
+  transition: 0.3s;
+}
+
+.link:hover::after {
+  width: 100%;
+}
+
+/* Right */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Sign in */
+.signIn {
+  padding: 8px 16px;
+  border-radius: 20px;
+  background: none;
+  font-family: "Poppins",sans-serif;
+  background: #016b45 !important;
+  color: white;
+  text-decoration: none;
+}
+
+/* 🔥 Mobile menu button */
+.menuBtn {
+  display: none;
+  background: none;
+  border: none;
+  background: none;
+  font-family: "Poppins",sans-serif;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* 🔥 Mobile dropdown */
+/* Mobile button */
+.menuBtn {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* 🔥 FULLSCREEN OVERLAY */
+.mobileOverlay {
+  position: fixed;
+  inset: 0;
+
+  /* 🔥 GLASS EFFECT */
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+pointer-events: all;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 999;
+}
+
+/* Close button */
+.closeBtn {
+  background: none !important;
+  border: none;
+  color: white;
+  font-size: 28px;
+  align-self: flex-end;
+  cursor: pointer;
+}
+
+/* Menu content */
+.mobileContent {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  /* ✨ FLOATING CARD EFFECT */
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  padding: 30px;
+  border-radius: 16px;
+
+  box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+}
+
+/* Links */
+.mobileContent a {
+  color: white;
+  font-size: 18px;
+  text-decoration: none;
+  font-weight: 500;
+font-family: "Poppins",sans-serif;
+  transition: all 0.3s ease;
+}
+
+.mobileContent a:hover {
+  color: #00ff9d;
+  transform: translateY(-2px);
+}
+
+/* Sign in button */
+.mobileSignIn {
+  margin-top: 20px;
+  padding: 12px;
+  border-radius: 20px;
+  text-align: center;
+background: #016b45 !important;
+
+}
+
+.mobileSignIn:hover{
+  background: #018f5a;
+}
+
+/*  RESPONSIVE */
+@media (max-width: 768px) {
+  .navLinks {
+    display: none;
+  }
+
+  .signIn {
+    display: none;
+  }
+
+  .menuBtn {
+    display: block;
+  }
+}

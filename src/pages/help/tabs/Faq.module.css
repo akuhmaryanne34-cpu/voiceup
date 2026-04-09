@@ -1,0 +1,65 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ITEM */
+.item {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+  background: white;
+}
+
+/* QUESTION BUTTON */
+.question {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 14px 16px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+
+  font-weight: 500;
+  font-size: 14px;
+  text-align: left;
+}
+
+/* HOVER */
+.question:hover {
+  background: #f9fafb;
+}
+
+/* ICON */
+.icon {
+  transition: transform 0.3s ease;
+}
+
+/* ROTATE WHEN OPEN */
+.rotate {
+  transform: rotate(180deg);
+}
+
+/* ANSWER WRAPPER (ANIMATION MAGIC) */
+.answerWrapper {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+}
+
+/* OPEN STATE */
+.open {
+  max-height: 200px;
+}
+
+/* ANSWER CONTENT */
+.answer {
+  padding: 0 16px 14px 16px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #555;
+}

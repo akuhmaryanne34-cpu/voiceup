@@ -1,0 +1,102 @@
+
+.trending {
+  position: relative;
+  background-color: white;
+  padding: 80px 20px;
+  text-align: center;
+  /* background: url("/hero-bg.jpg") center/cover no-repeat; */
+  overflow: hidden;
+  justify-content: center;
+}
+
+
+/* CONTAINER */
+.container {
+  position: relative;
+  z-index: 2;
+}
+
+/* TITLE */
+.title {
+  font-size: 34px;
+  font-weight: 600;
+  padding: 14px;
+  color: #0b1a12;
+}
+
+.subtitle {
+  color: #013220;
+}
+
+/* GRID */
+.grid {
+  margin-top: 40px;
+
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+
+  scroll-snap-type: x mandatory;
+}
+
+.grid::-webkit-scrollbar {
+  display: none;
+}
+
+/* VIDEO CARD WRAPPER */
+.videoCard {
+  position: relative;
+height: 370px;
+  border-radius: 16px;
+  overflow: hidden;
+
+  background: rgba(255,255,255,0.06);
+
+  border: 1px solid rgba(255,255,255,0.1);
+
+  backdrop-filter: blur(10px);
+
+  box-shadow: 0 10px 30px  linear-gradient(
+  135deg,
+  #050705 0%,
+  #013220 50%,
+  #0b1a12 100%
+);
+
+  transition: 0.3s ease;
+}
+ 
+.badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+
+  background: #013220;
+  color: white;
+
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 20px;
+
+  z-index: 2;
+}
+
+/* FORCE EMBED TO FIT */
+.videoCard blockquote {
+  width: 100% !important;
+  margin: 0 !important;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

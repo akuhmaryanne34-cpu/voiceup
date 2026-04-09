@@ -1,0 +1,79 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* HEADER */
+.header h2 {
+  font-size: 26px;
+  font-weight: 600;
+  color: #0b1a12;
+}
+
+.header p {
+  margin-top: 6px;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* CONTENT */
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.content p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #444;
+}
+
+/* HIGHLIGHT BOX */
+.highlight {
+  padding: 16px;
+  border-radius: 12px;
+
+  background: linear-gradient(
+    135deg,
+    #050705 0%,
+    #013220 50%,
+    #0b1a12 100%
+  );
+
+  color: white;
+}
+
+.highlight h4 {
+  margin-bottom: 6px;
+  font-size: 16px;
+}
+
+.highlight p {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* FAQ */
+.faqSection h3 {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+/* NO RESULT */
+.noResult {
+  font-size: 13px;
+  color: #999;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .header h2 {
+    font-size: 22px;
+  }
+
+  .content p {
+    font-size: 13px;
+  }
+}

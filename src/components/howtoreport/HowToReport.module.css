@@ -1,0 +1,121 @@
+/* ================= SECTION ================= */
+.section {
+  padding: 100px 20px;
+  background: #f9fafb;
+}
+
+/* ================= CONTAINER ================= */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* ================= TITLE ================= */
+.title {
+  font-size: 30px;
+  font-weight: 600;
+  color: #0b1a12;
+}
+
+.subtitle {
+  margin-top: 10px;
+  font-size: 14px ;
+  line-height: 1.6;
+  color: #202020;
+}
+
+/* ================= GRID ================= */
+.grid {
+  margin-top: 60px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+/* ================= CARD ================= */
+.card {
+  position: relative;
+  overflow: hidden;
+
+  padding: 29px;
+  border-radius: 18px;
+
+  /* 🔥 YOUR BRAND GRADIENT */
+  background: linear-gradient(
+    135deg,
+    #050705 0%,
+    #013220 50%,
+    #0b1a12 100%
+  );
+
+  /* SUBTLE BORDER */
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  /* DEPTH */
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+
+  transition: all 0.35s ease;
+
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ================= LIGHT OVERLAY ================= */
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 18px;
+
+  background: linear-gradient(
+    to top right,
+    rgba(255,255,255,0.06),
+    transparent
+  );
+
+  pointer-events: none;
+}
+
+/* ================= HOVER ================= */
+.card:hover {
+  transform: translateY(-10px) scale(1.02);
+
+  box-shadow:
+    0 25px 60px rgba(0, 0, 0, 0.7),
+    0 0 25px rgba(1, 50, 32, 0.45);
+}
+
+/* ================= ICON ================= */
+.icon {
+  font-size: 30px;
+  color: #34d399; /* soft green */
+}
+
+.grid {
+  margin-top: 60px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}

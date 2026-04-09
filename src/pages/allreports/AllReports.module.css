@@ -1,0 +1,175 @@
+/* PAGE */
+.page {
+  background: #f8fafc;
+}
+
+/* HERO */
+.hero {
+  padding: 80px 20px 120px;
+
+  background: linear-gradient(
+    135deg,
+    #050705 0%,
+    #013220 50%,
+    #0b1a12 100%
+  );
+}
+
+/* CONTENT */
+.heroContent {
+  max-width: 1100px;
+  margin: auto;
+  color: white;
+}
+
+/* TITLE */
+.heroContent h1 {
+  font-size: 40px;
+  
+}
+
+.heroContent p {
+  margin-top: 8px;
+  color: rgba(255,255,255,0.7);
+}
+
+/* GRAPH */
+.graph {
+  margin-top: 30px;
+
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.08);
+
+  border-radius: 12px;
+  padding: 20px;
+
+  backdrop-filter: blur(10px);
+}
+
+/* STATS */
+.stats {
+  margin-top: 20px;
+
+  display: flex;
+  justify-content: space-between;
+}
+
+.stats h2 {
+  font-size: 24px;
+}
+
+.stats p {
+  font-size: 13px;
+  color: rgba(255,255,255,0.6);
+}
+
+.green {
+  color: #22c55e;
+}
+
+/* SEARCH CARD */
+.searchCard {
+  margin: -60px auto 50px;
+  max-width: 800px;
+
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+
+  backdrop-filter: blur(12px);
+
+  padding: 20px;
+  border-radius: 12px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.searchCard h3 {
+  margin-bottom: 10px;
+}
+
+/* SEARCH BOX */
+.searchBox {
+  display: flex;
+  height: 45px;
+
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.searchBox input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 0 12px;
+}
+
+.searchBox button {
+  background: #013220;
+  color: white;
+  border: none;
+  padding: 0 20px;
+  cursor: pointer;
+}
+
+/* CARDS */
+.cards {
+  padding: 60px 20px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: white;
+
+  border: 1px solid #013220;
+  border-radius: 12px;
+
+  padding: 20px;
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+
+  transition: 0.3s;
+
+  h4{
+    color: #0b1a12;
+  }
+
+  p{
+    margin-top: 10px;
+  font-size: 14px ;
+  line-height: 1.6;
+  color: #202020;
+  }
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .cardGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .cardGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

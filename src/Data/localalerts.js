@@ -1,0 +1,42 @@
+export const localalerts = [
+  {
+    id: 1,
+    title: "Flooding in Lekki",
+    location: "Lekki",
+    status: "urgent",
+    image: "/img1.jpeg",
+    date: "2 hours ago",
+  },
+  {
+    id: 2,
+    title: "Bad road in Yaba",
+    location: "Yaba",
+    status: "ongoing",
+    image: "/img2.jpeg",
+    date: "5 hours ago",
+  },
+  {
+    id: 3,
+    title: "Power outage in Ikeja",
+    location: "Ikeja",
+    status: "resolved",
+    image: "/img3.jpeg",
+    date: "1 day ago",
+  },
+  {
+    id: 4,
+    title: "Traffic congestion in Ajah",
+    location: "Ajah",
+    status: "ongoing",
+    image: "/img4.jpeg",
+    date: "3 hours ago",
+  },
+  {
+    id: 5,
+    title: "Blocked drainage in Surulere",
+    location: "Surulere",
+    status: "urgent",
+    image: "/img5.jpeg",
+    date: "6 hours ago",
+  },
+];
